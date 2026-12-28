@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/mmonno/medaltvscript/refs/heads/main/popup.lua"))()
