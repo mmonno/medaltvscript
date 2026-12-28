@@ -66,5 +66,3 @@ dontClickButton.MouseButton1Click:Connect(function()
 end)
 
 screenGui.Parent = player:WaitForChild("PlayerGui")
-
-test
